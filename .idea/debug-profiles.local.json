@@ -1,0 +1,10 @@
+{
+  "debug-profiles": [
+    {
+      "id": "6e514ffe-0851-4e1e-ab52-b135e0d89e25",
+      "type": "gdb",
+      "name": "C:\\msys64\\ucrt64\\bin\\gdb.exe",
+      "executable": "C:\\msys64\\ucrt64\\bin\\gdb.exe"
+    }
+  ]
+}
